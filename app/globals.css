@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4f7f5;
+  --ink: #12281f;
+  --muted: #5f7268;
+  --accent: #0e7a5f;
+  --panel: #ffffff;
+  --line: #d8e2dc;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+.font-display { font-family: var(--font-display), Georgia, serif; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--accent); color: #fff; border-radius: 999px;
+  padding: 14px 28px; font-weight: 600; transition: opacity .15s;
+}
+.btn:hover { opacity: .9; }
+.btn-ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
